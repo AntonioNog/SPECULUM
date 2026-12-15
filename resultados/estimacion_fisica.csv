@@ -1,0 +1,7 @@
+diseno,t_r_us,toffoli,logicos,d,fabricas,fisicos_datos,fisicos_fabricas,fisicos,peso_fabricas_pct,dias,veces_ventana,volumen_cubit_dia
+R+,1.0,3.442e+11,177414,35,210,6.898e+08,3.859e+07,7.28e+08,5.3,3.98,574,2.9e+09
+R+,10.0,3.442e+11,177414,37,23,7.686e+08,4.723e+06,7.73e+08,0.6,39.8,5737,3.08e+10
+NUCOMP equilibrado (modelo),1.0,3.56e+10,83050,33,198,2.88e+08,3.234e+07,3.2e+08,10.1,0.412,59,1.32e+08
+NUCOMP equilibrado (modelo),10.0,3.56e+10,83050,35,21,3.229e+08,3.859e+06,3.27e+08,1.2,4.12,593,1.35e+09
+NUCOMP peor caso (modelo),1.0,6.11e+10,83050,33,198,2.88e+08,3.234e+07,3.2e+08,10.1,0.707,102,2.27e+08
+NUCOMP peor caso (modelo),10.0,6.11e+10,83050,35,21,3.229e+08,3.859e+06,3.27e+08,1.2,7.07,1018,2.31e+09
