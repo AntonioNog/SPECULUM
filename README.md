@@ -1,6 +1,43 @@
-# SPECULUM · Circuitos reversibles para Cl(Δ)
+# SPECULUM · Aritmética reversible de grupos de clases
 
-Este repositorio implementa la composición y reducción de formas cuadráticas binarias positivas primitivas de igual discriminante negativo. Ofrece tres generadores de puertas X, CX y CCX, simulación exacta en la base computacional, exportación OpenQASM 3 y conteos lógicos. Es un artefacto de investigación. La variante NUCOMP de este repositorio tiene un coste mayor que R+.
+[![Pruebas](https://github.com/AntonioNog/SPECULUM/actions/workflows/tests.yml/badge.svg)](https://github.com/AntonioNog/SPECULUM/actions/workflows/tests.yml)
+[Versión citada en el artículo](https://github.com/AntonioNog/SPECULUM/tree/85783704d301adfdc649094c8d5900a80aa7e1cd) · [Auditoría matemática](NOTAS.md) · [HarmoniQ para Python](https://github.com/AntonioNog/HarmoniQ-Python)
+
+**José Antonio Noguerón Méndez** · Circuitos X, CX y CCX para la ley de grupo en Cl(Δ), con Δ negativo.
+
+SPECULUM genera la composición de Gauss seguida de reducción canónica, admite divisores comunes entre los líderes y comprueba la limpieza de auxiliares. Cada ejemplo tiene una referencia aritmética y una unidad de coste explícita.
+
+## Elegir una ruta de verificación
+
+| Objetivo | Comando desde la raíz | Evidencia |
+|---|---|---|
+| Comprobar la instalación | `python3 -m unittest -v` | Orientación, anchos, entradas inválidas y OpenQASM |
+| Recontar sin expandir la lista de puertas | `python3 ancho.py 1024 2048` | Hilos y puertas por bloque |
+| Reproducir el dominio pequeño | `python3 exhaustiva.py` | [Resultados de 2 a 5 bits](resultados/exhaustiva.txt) |
+| Probar la traslación en el sitio | `python3 acumulador.py` | [Permutaciones por discriminante](resultados/acumulador.txt) |
+| Ejecutar casos intermedios | `python3 bateria.py` | [4 096 pares por ancho](resultados/bateria.txt) |
+| Reproducir los 403 descensos | `python3 testigo.py` | [Producto normalizado](resultados/testigo.txt) |
+
+## Interoperabilidad con HarmoniQ
+
+La edición [HarmoniQ-Python](https://github.com/AntonioNog/HarmoniQ-Python) integra los generadores de reducción, v1 y R+ de la versión citada. También puede importar el subconjunto reversible de OpenQASM 3 que emite este repositorio. Con HarmoniQ instalado, ejecuta desde SPECULUM en una ruta donde no exista `producto.qasm`.
+
+```sh
+python3 exportar_qasm.py 2 producto.qasm
+```
+
+```python
+from pathlib import Path
+from harmoniq import import_reversible, resources
+c = import_reversible(Path("producto.qasm").read_text())
+assert c.qubit_count == resources(2).wires == 770
+```
+
+El motor de permutaciones opera sobre estados de base. Evita ejecutar estas redes en un simulador que reserve amplitudes para todos los estados. En anchos grandes usa fórmulas o recorridos en flujo.
+
+## Qué reproduce la integración continua
+
+El flujo de [GitHub Actions](.github/workflows/tests.yml) ejecuta las pruebas unitarias y compara las salidas de acumulador y exhaustiva con los registros. Los ensayos de 16 a 1024 bits se ejecutan por separado. Las estimaciones de tiempo físico dependen del modelo de hardware.
 
 ## Reproducción
 
