@@ -1,0 +1,8 @@
+aritmetica_compacta 2 15 ABC and private pool OK
+speculum_rapido 2 15 ABC and private pool OK
+aritmetica_compacta 3 255 ABC and private pool OK
+speculum_rapido 3 255 ABC and private pool OK
+aritmetica_compacta 4 4367 ABC and private pool OK
+speculum_rapido 4 4367 ABC and private pool OK
+aritmetica_compacta 5 69841 ABC and private pool OK
+speculum_rapido 5 69841 ABC and private pool OK

@@ -1,0 +1,7 @@
+10000 exact references OK
+fallback, second swap OK 32
+form 2050 32 {'W': 28830, 'CCX': 7347200, 'CX': 7353350, 'X': 0}
+bez 1039 32 {'W': 19871, 'CCX': 3191808, 'CX': 3198042, 'X': 0}
+fallback, second swap OK 64
+form 2050 64 {'W': 28958, 'CCX': 14694400, 'CX': 14700550, 'X': 0}
+bez 1039 64 {'W': 19999, 'CCX': 6383616, 'CX': 6389850, 'X': 0}

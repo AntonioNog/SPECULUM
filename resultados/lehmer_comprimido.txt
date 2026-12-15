@@ -1,0 +1,12 @@
+form 9 4 gates verified {'W': 144, 'CCX': 4032, 'CX': 4059, 'X': 0}
+form 20 32 gates verified {'W': 410, 'CCX': 71680, 'CX': 71740, 'X': 0}
+form 20 64 gates verified {'W': 538, 'CCX': 143360, 'CX': 143420, 'X': 0}
+form 2050 32 formula only {'W': 28830, 'CCX': 7347200, 'CX': 7353350, 'X': 0}
+form 2050 64 formula only {'W': 28958, 'CCX': 14694400, 'CX': 14700550, 'X': 0}
+bez 9 4 gates verified {'W': 189, 'CCX': 3456, 'CX': 3510, 'X': 0}
+bez 20 32 gates verified {'W': 510, 'CCX': 61440, 'CX': 61560, 'X': 0}
+bez 20 64 gates verified {'W': 638, 'CCX': 122880, 'CX': 123000, 'X': 0}
+bez 1039 32 formula only {'W': 19871, 'CCX': 3191808, 'CX': 3198042, 'X': 0}
+bez 1039 64 formula only {'W': 19999, 'CCX': 6383616, 'CX': 6389850, 'X': 0}
+{"b": 32, "unique": 10000, "d_gt1": 3472, "bez_windows": 20513, "bez_fallback": 70, "bez_wide": 63, "form_windows": 19828, "fallback": 10000, "wide_fallback": 2, "short_progress": 7781, "max_block": 13, "max_swaps": 403}
+{"b": 64, "unique": 10000, "d_gt1": 3472, "bez_windows": 19442, "bez_fallback": 70, "bez_wide": 63, "form_windows": 18770, "fallback": 10000, "wide_fallback": 2, "short_progress": 7776, "max_block": 26, "max_swaps": 403}

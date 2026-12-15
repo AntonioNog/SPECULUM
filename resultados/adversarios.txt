@@ -1,0 +1,3 @@
+[{'category': 'extremo', 'D_bits': 2048, 'A_bits': 2046, 'd': 1, 'zero': False, 'rounds': 2050, 'swaps': 1}, {'category': 'extremo', 'D_bits': 2050, 'A_bits': 2048, 'd': 1, 'zero': False, 'rounds': 2052, 'swaps': 1}] 63 2052 1
+shared 335923 6574331366 6735404354 OK
+comp 463703 6574314908 6735404354 OK

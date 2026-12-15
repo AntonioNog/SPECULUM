@@ -1,0 +1,578 @@
+[
+  {
+    "category": "extremo",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 2050,
+    "swaps": 1
+  },
+  {
+    "category": "extremo",
+    "D_bits": 2050,
+    "A_bits": 2048,
+    "d": 1,
+    "zero": false,
+    "rounds": 2052,
+    "swaps": 1
+  },
+  {
+    "category": "d_s0",
+    "D_bits": 2048,
+    "A_bits": 1,
+    "d": 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068606,
+    "zero": true,
+    "rounds": 3,
+    "swaps": 0
+  },
+  {
+    "category": "d_s0",
+    "D_bits": 2048,
+    "A_bits": 1,
+    "d": 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068606,
+    "zero": true,
+    "rounds": 3,
+    "swaps": 0
+  },
+  {
+    "category": "inverso403",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 2820,
+    "swaps": 403
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2042,
+    "d": 4,
+    "zero": false,
+    "rounds": 1852,
+    "swaps": 203
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1807,
+    "swaps": 188
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1894,
+    "swaps": 207
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1926,
+    "swaps": 217
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1944,
+    "swaps": 223
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2043,
+    "d": 3,
+    "zero": false,
+    "rounds": 1876,
+    "swaps": 209
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1850,
+    "swaps": 197
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1871,
+    "swaps": 200
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1889,
+    "swaps": 210
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2040,
+    "d": 8,
+    "zero": false,
+    "rounds": 1827,
+    "swaps": 196
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1894,
+    "swaps": 209
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1907,
+    "swaps": 214
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1905,
+    "swaps": 212
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1857,
+    "swaps": 202
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2040,
+    "d": 8,
+    "zero": false,
+    "rounds": 1886,
+    "swaps": 213
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1856,
+    "swaps": 201
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1845,
+    "swaps": 198
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1872,
+    "swaps": 203
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1885,
+    "swaps": 210
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2037,
+    "d": 27,
+    "zero": false,
+    "rounds": 1866,
+    "swaps": 203
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2039,
+    "d": 10,
+    "zero": false,
+    "rounds": 1810,
+    "swaps": 193
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2042,
+    "d": 4,
+    "zero": false,
+    "rounds": 1867,
+    "swaps": 206
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1905,
+    "swaps": 210
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1854,
+    "swaps": 195
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1885,
+    "swaps": 208
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1914,
+    "swaps": 215
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1842,
+    "swaps": 197
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1838,
+    "swaps": 199
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1826,
+    "swaps": 199
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2040,
+    "d": 8,
+    "zero": false,
+    "rounds": 1845,
+    "swaps": 200
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1849,
+    "swaps": 198
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1830,
+    "swaps": 197
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2040,
+    "d": 8,
+    "zero": false,
+    "rounds": 1827,
+    "swaps": 198
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2039,
+    "d": 10,
+    "zero": false,
+    "rounds": 1870,
+    "swaps": 209
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1876,
+    "swaps": 207
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1895,
+    "swaps": 210
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1911,
+    "swaps": 214
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2043,
+    "d": 3,
+    "zero": false,
+    "rounds": 1961,
+    "swaps": 226
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1831,
+    "swaps": 196
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2036,
+    "d": 26,
+    "zero": false,
+    "rounds": 1889,
+    "swaps": 208
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2037,
+    "d": 26,
+    "zero": false,
+    "rounds": 1852,
+    "swaps": 203
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1876,
+    "swaps": 207
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1957,
+    "swaps": 224
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1861,
+    "swaps": 204
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2042,
+    "d": 4,
+    "zero": false,
+    "rounds": 1850,
+    "swaps": 197
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2038,
+    "d": 14,
+    "zero": false,
+    "rounds": 1860,
+    "swaps": 201
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2041,
+    "d": 6,
+    "zero": false,
+    "rounds": 1894,
+    "swaps": 213
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2037,
+    "d": 19,
+    "zero": false,
+    "rounds": 1874,
+    "swaps": 209
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2042,
+    "d": 4,
+    "zero": false,
+    "rounds": 1867,
+    "swaps": 206
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1784,
+    "swaps": 189
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2039,
+    "d": 10,
+    "zero": false,
+    "rounds": 1864,
+    "swaps": 207
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1876,
+    "swaps": 205
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1809,
+    "swaps": 192
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1899,
+    "swaps": 210
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1805,
+    "swaps": 188
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2038,
+    "d": 14,
+    "zero": false,
+    "rounds": 1935,
+    "swaps": 218
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2042,
+    "d": 4,
+    "zero": false,
+    "rounds": 1881,
+    "swaps": 212
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2044,
+    "d": 2,
+    "zero": false,
+    "rounds": 1823,
+    "swaps": 194
+  },
+  {
+    "category": "aleatorio",
+    "D_bits": 2048,
+    "A_bits": 2046,
+    "d": 1,
+    "zero": false,
+    "rounds": 1855,
+    "swaps": 202
+  }
+]
