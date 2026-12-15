@@ -2,6 +2,8 @@ name: circuitos
 on: [push, pull_request]
 permissions:
   contents: read
+env:
+  PYTHONPATH: historico
 jobs:
   pruebas:
     runs-on: ubuntu-latest
@@ -10,7 +12,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install git+https://github.com/AntonioNog/HarmoniQ-Python.git
+      - run: pip install numpy git+https://github.com/AntonioNog/HarmoniQ-Python.git
       - run: python -m unittest -v
       - run: python acumulador.py | diff resultados/acumulador.txt -
       - run: python exhaustiva.py | diff resultados/exhaustiva.txt -
+      - run: python contraste_formulas.py
+      - run: python intermedios.py | diff resultados/intermedios.txt -
+      - run: python validar_pequenos.py | diff resultados/validar_pequenos.txt -
+      - run: python rapido_pequenos.py | diff resultados/rapido_pequenos.txt -
+      - run: python control.py | diff resultados/control.txt -
+      - run: python contraste.py | diff resultados/contraste.txt -
+      - run: python lehmer_comprimido.py | diff resultados/lehmer_comprimido.txt -
+      - run: python verify_bounds.py | diff resultados/bounds.txt -
+  auditorias:
+    # Los dos lotes de 64 pares a 1024 bits. Unos minutos cada uno.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python adversarios.py | diff resultados/adversarios.txt -
+      - run: python profundos.py | diff resultados/profundos.txt -
