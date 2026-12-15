@@ -20,7 +20,30 @@ SPECULUM genera la composición de Gauss seguida de reducción canónica, admite
 
 ## Interoperabilidad con HarmoniQ
 
-La edición [HarmoniQ-Python](https://github.com/AntonioNog/HarmoniQ-Python) integra los generadores de reducción, v1 y R+ de la versión citada. También puede importar el subconjunto reversible de OpenQASM 3 que emite este repositorio. Con HarmoniQ instalado, ejecuta desde SPECULUM en una ruta donde no exista `producto.qasm`.
+SPECULUM usa [HarmoniQ-Python](https://github.com/AntonioNog/HarmoniQ-Python) como librería: el módulo [`grupos_de_clases.py`](grupos_de_clases.py) toma los generadores de reducción, v1 y R+ de este repositorio y los entrega como circuitos de HarmoniQ. La dependencia va en un solo sentido; la librería no contiene nada de SPECULUM.
+
+```sh
+pip install git+https://github.com/AntonioNog/HarmoniQ-Python.git
+```
+
+```python
+import grupos_de_clases as gc
+
+c = gc.class_group_multiply(width=2, variant="r_plus")
+assert c.qubit_count == gc.resources(2).wires == 770
+print(gc.resources(1024))    # Resources(wires=177406, ccx=989208026)
+```
+
+El circuito es un `QuantumCircuit` de HarmoniQ, así que se guarda sin pérdida en su formato nativo HQC:
+
+```python
+from harmoniq import to_hqc, from_hqc
+
+texto = to_hqc(c)
+assert from_hqc(texto).circuit.qubit_count == 770
+```
+
+También lee el subconjunto reversible de OpenQASM que emite este repositorio. Ejecuta desde SPECULUM en una ruta donde no exista `producto.qasm`.
 
 ```sh
 python3 exportar_qasm.py 2 producto.qasm
@@ -28,10 +51,12 @@ python3 exportar_qasm.py 2 producto.qasm
 
 ```python
 from pathlib import Path
-from harmoniq import import_reversible, resources
-c = import_reversible(Path("producto.qasm").read_text())
-assert c.qubit_count == resources(2).wires == 770
+import grupos_de_clases as gc
+c = gc.import_reversible(Path("producto.qasm").read_text())
+assert c.qubit_count == gc.resources(2).wires == 770
 ```
+
+Para la auditoría exhaustiva de los generadores contra HarmoniQ: `python3 auditoria_harmoniq.py`.
 
 El motor de permutaciones opera sobre estados de base. Evita ejecutar estas redes en un simulador que reserve amplitudes para todos los estados. En anchos grandes usa fórmulas o recorridos en flujo.
 
