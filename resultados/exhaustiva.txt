@@ -1,0 +1,12 @@
+Speculum(w=2, name='composition', shared=True) {'w': 2, 'pairs': 15, 'common': 4, 'W': 770, 'X': 266, 'CX': 48047, 'CCX': 19016, 'D': 28730, 'Dccx': 11112}
+Nucomp(w=2, name='composition', shared=False, limit=None) {'w': 2, 'pairs': 15, 'common': 4, 'W': 1927, 'X': 362, 'CX': 277119, 'CCX': 109398, 'D': 155108, 'Dccx': 60214}
+Nucomp(w=2, name='composition', shared=False, limit=1) {'w': 2, 'pairs': 15, 'common': 4, 'W': 1927, 'X': 362, 'CX': 277119, 'CCX': 109398, 'D': 155104, 'Dccx': 60214}
+Speculum(w=3, name='composition', shared=True) {'w': 3, 'pairs': 255, 'common': 106, 'W': 933, 'X': 350, 'CX': 69055, 'CCX': 27584, 'D': 40932, 'Dccx': 15800}
+Nucomp(w=3, name='composition', shared=False, limit=None) {'w': 3, 'pairs': 255, 'common': 106, 'W': 2296, 'X': 458, 'CX': 383021, 'CCX': 151374, 'D': 213442, 'Dccx': 82892}
+Nucomp(w=3, name='composition', shared=False, limit=1) {'w': 3, 'pairs': 255, 'common': 106, 'W': 2296, 'X': 458, 'CX': 383021, 'CCX': 151374, 'D': 213440, 'Dccx': 82892}
+Speculum(w=4, name='composition', shared=True) {'w': 4, 'pairs': 4367, 'common': 1624, 'W': 1146, 'X': 442, 'CX': 105289, 'CCX': 42346, 'D': 61668, 'Dccx': 23762}
+Nucomp(w=4, name='composition', shared=False, limit=None) {'w': 4, 'pairs': 4367, 'common': 1624, 'W': 2703, 'X': 562, 'CX': 508261, 'CCX': 201066, 'D': 282280, 'Dccx': 109606}
+Nucomp(w=4, name='composition', shared=False, limit=1) {'w': 4, 'pairs': 4367, 'common': 1624, 'W': 2703, 'X': 562, 'CX': 508261, 'CCX': 201066, 'D': 282280, 'Dccx': 109606}
+Speculum(w=5, name='composition', shared=True) {'w': 5, 'pairs': 69841, 'common': 24380, 'W': 1309, 'X': 526, 'CX': 135177, 'CCX': 54594, 'D': 78844, 'Dccx': 30322}
+Nucomp(w=5, name='composition', shared=False, limit=None) {'w': 5, 'pairs': 69841, 'common': 24380, 'W': 3072, 'X': 658, 'CX': 647779, 'CCX': 256422, 'D': 358744, 'Dccx': 139270}
+Nucomp(w=5, name='composition', shared=False, limit=1) {'w': 5, 'pairs': 69841, 'common': 24380, 'W': 3072, 'X': 658, 'CX': 647779, 'CCX': 256422, 'D': 358744, 'Dccx': 139270}

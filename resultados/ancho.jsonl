@@ -1,0 +1,14 @@
+{"model": "Speculum", "w": 2, "W": 770, "scratch": 729, "X": 266, "CX": 48047, "CCX": 19016, "CCX_blocks": {"add": 686, "bezout": 4016, "div": 588, "mul": 1216, "reducer": 12510}}
+{"model": "Nucomp", "w": 2, "W": 1927, "scratch": 1886, "X": 362, "CX": 277119, "CCX": 109398, "CCX_blocks": {"add": 718, "bezout": 4016, "div": 804, "mul": 3984, "partial": 3696, "reducer": 96180}}
+{"model": "Speculum", "w": 4, "W": 1146, "scratch": 1081, "X": 442, "CX": 105289, "CCX": 42346, "CCX_blocks": {"add": 1042, "bezout": 11168, "div": 1412, "mul": 2456, "reducer": 26268}}
+{"model": "Nucomp", "w": 4, "W": 2703, "scratch": 2638, "X": 562, "CX": 508261, "CCX": 201066, "CCX_blocks": {"add": 1042, "bezout": 11168, "div": 1820, "mul": 7536, "partial": 9568, "reducer": 169932}}
+{"model": "Speculum", "w": 5, "W": 1309, "scratch": 1232, "X": 526, "CX": 135177, "CCX": 54594, "CCX_blocks": {"add": 1202, "bezout": 15340, "div": 1932, "mul": 3144, "reducer": 32976}}
+{"model": "Nucomp", "w": 5, "W": 3072, "scratch": 2995, "X": 658, "CX": 647779, "CCX": 256422, "CCX_blocks": {"add": 1194, "bezout": 15340, "div": 2448, "mul": 9632, "partial": 13440, "reducer": 214368}}
+{"model": "Speculum", "w": 16, "W": 3274, "scratch": 3065, "X": 1466, "CX": 838189, "CCX": 343280, "CCX_blocks": {"add": 3034, "bezout": 105088, "div": 13204, "mul": 17360, "reducer": 204594}}
+{"model": "Nucomp", "w": 16, "W": 7207, "scratch": 6998, "X": 1730, "CX": 3292225, "CCX": 1306874, "CCX_blocks": {"add": 2906, "bezout": 105088, "div": 15436, "mul": 50424, "partial": 97216, "reducer": 1035804}}
+{"model": "Speculum", "w": 32, "W": 6052, "scratch": 5651, "X": 2818, "CX": 2824743, "CCX": 1160736, "CCX_blocks": {"add": 5630, "bezout": 358912, "div": 47004, "mul": 57216, "reducer": 691974}}
+{"model": "Nucomp", "w": 32, "W": 13149, "scratch": 12748, "X": 3274, "CX": 10714699, "CCX": 4256070, "CCX_blocks": {"add": 5358, "bezout": 358912, "div": 53460, "mul": 165224, "partial": 353856, "reducer": 3319260}}
+{"model": "Speculum", "w": 64, "W": 11606, "scratch": 10821, "X": 5514, "CX": 10346385, "CCX": 4256762, "CCX_blocks": {"add": 10786, "bezout": 1297920, "div": 176292, "mul": 205048, "reducer": 2566716}}
+{"model": "Nucomp", "w": 64, "W": 24995, "scratch": 24210, "X": 6354, "CX": 38259285, "CCX": 15200730, "CCX_blocks": {"add": 10242, "bezout": 1297920, "div": 197340, "mul": 591968, "partial": 1346368, "reducer": 11756892}}
+{"model": "Speculum", "w": 1024, "W": 177406, "scratch": 165101, "X": 86186, "CX": 2402751673, "CCX": 989208026, "CCX_blocks": {"add": 164530, "bezout": 293036032, "div": 42172612, "mul": 46601768, "reducer": 607233084}}
+{"model": "Nucomp", "w": 1024, "W": 379387, "scratch": 367082, "X": 98546, "CX": 8728792381, "CCX": 3467961722, "CCX_blocks": {"add": 156242, "bezout": 293036032, "div": 46440700, "mul": 135350928, "partial": 328245568, "reducer": 2664732252}}

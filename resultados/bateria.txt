@@ -1,0 +1,6 @@
+Speculum(w=16, name='composition', shared=True) {'w': 16, 'pairs': 4096, 'common': 685, 'W': 3274, 'X': 1466, 'CX': 838189, 'CCX': 343280, 'D': 476482, 'Dccx': 181418}
+Nucomp(w=16, name='composition', shared=False, limit=None) {'w': 16, 'pairs': 4096, 'common': 685, 'W': 7207, 'X': 1730, 'CX': 3292225, 'CCX': 1306874, 'D': 1798704, 'Dccx': 696298}
+Speculum(w=32, name='composition', shared=True) {'w': 32, 'pairs': 4096, 'common': 717, 'W': 6052, 'X': 2818, 'CX': 2824743, 'CCX': 1160736, 'D': 1593634, 'Dccx': 604000}
+Nucomp(w=32, name='composition', shared=False, limit=None) {'w': 32, 'pairs': 4096, 'common': 717, 'W': 13149, 'X': 3274, 'CX': 10714699, 'CCX': 4256070, 'D': 5827560, 'Dccx': 2249776}
+Speculum(w=64, name='composition', shared=True) {'w': 64, 'pairs': 4096, 'common': 694, 'W': 11606, 'X': 5514, 'CX': 10346385, 'CCX': 4256762, 'D': 5810500, 'Dccx': 2195674}
+Nucomp(w=64, name='composition', shared=False, limit=None) {'w': 64, 'pairs': 4096, 'common': 694, 'W': 24995, 'X': 6354, 'CX': 38259285, 'CCX': 15200730, 'D': 20751924, 'Dccx': 7996350}

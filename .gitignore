@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.qasm
+*.qasm.gz
+.DS_Store
+.venv/

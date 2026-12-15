@@ -1,0 +1,11 @@
+bezout_lineal OK
+clases OK
+gauss OK
+composicion OK
+qrom OK
+inversion OK
+variable OK
+divsteps OK
+e1 OK
+e2 OK
+e3 OK
