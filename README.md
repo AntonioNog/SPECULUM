@@ -83,6 +83,13 @@ Para la auditoría exhaustiva de los generadores contra HarmoniQ: `python3 audit
 
 El motor de permutaciones opera sobre estados de base. Evita ejecutar estas redes en un simulador que reserve amplitudes para todos los estados. En anchos grandes usa fórmulas o recorridos en flujo.
 
+## Licencia
+
+El código está bajo [Apache 2.0](LICENSE). La documentación, los registros de
+`resultados/` y de `historico/`, los archivos de auditoría en JSON y el texto del
+artículo están bajo [CC BY 4.0](LICENSE-DOCS.md). Al reutilizar cualquier parte,
+cita el commit verificado: `SHA256.txt` fija el contenido exacto de esa versión.
+
 ## Qué reproduce la integración continua
 
 El flujo de [GitHub Actions](.github/workflows/tests.yml) tiene dos trabajos. El primero ejecuta las pruebas unitarias y compara con su registro las salidas de acumulador, exhaustiva, los contrastes de R y R+ en anchos chicos, el prototipo de Lehmer y las cotas finitas; además corre `contraste_formulas.py`, que falla si alguna fórmula deja de reproducir los cuadros 7.6a, 7.6b o 7.6c. El segundo audita los dos lotes de 64 pares a 1024 bits y tarda unos minutos. La batería intermedia y el testigo de 403 descensos se ejecutan aparte. Las estimaciones de tiempo físico dependen del modelo de hardware.
