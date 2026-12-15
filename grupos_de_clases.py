@@ -23,8 +23,10 @@ for _ruta in (_RAIZ, _RAIZ / "historico"):
     if str(_ruta) not in sys.path:
         sys.path.insert(0, str(_ruta))
 
+import aritmetica_compacta as r  # noqa: E402
 import composicion_lineal as v1  # noqa: E402
 import e2  # noqa: E402
+import speculum_qualtran as sq  # noqa: E402
 import speculum_rapido as rp  # noqa: E402
 
 
@@ -35,16 +37,33 @@ class Resources:
 
 
 def resources(width: int, variant="r_plus"):
-    """Cuenta una operación limpia, con su descómputo. Sin expandir compuertas."""
+    """Cuenta una operación limpia, con su descómputo. Sin expandir compuertas.
+
+    Variantes:
+      reduction   el reductor canónico por sí solo
+      v1          red original, calendario de bancos separados (6.1)
+      v1_shared   la misma red con el banco común del teorema 4
+      r           control intermedio: aritmética de R+ con el Bézout y el
+                  reductor de v1, banco común
+      r_plus      red final, banco común
+
+    El coste CCX de v1 no depende del calendario (teorema 4); sólo cambian
+    el ancho y la profundidad. Los valores de v1_shared, r y r_plus a
+    w=1024 son los tres del cuadro 7.6b del artículo.
+    """
     if type(width) is not int or width < 2:
         raise ValueError("width >= 2")
     if variant == "reduction":
         return Resources(97 * width + 223, 14 * width * (85 * (width + 5) + 10))
     if variant == "r_plus":
         return Resources(*rp.costs(width, True))
+    if variant == "r":
+        return Resources(*r.costs(width, True))
     if variant == "v1":
         return Resources(*v1.costs(width))
-    raise ValueError("variant must be reduction, r_plus or v1")
+    if variant == "v1_shared":
+        return Resources(sq.Speculum(width, shared=True).plan()[0], v1.costs(width)[1])
+    raise ValueError("variant must be reduction, v1, v1_shared, r or r_plus")
 
 
 def gate_stream(width: int, variant="r_plus"):
@@ -54,6 +73,10 @@ def gate_stream(width: int, variant="r_plus"):
         return e2.compile_reducer(width)[2]()
     if variant == "v1":
         return v1.compile_composition(width)[1]()
+    if variant == "v1_shared":
+        return sq.Speculum(width, shared=True).gates()
+    if variant == "r":
+        return r.Speculum(width, shared=True).gates()
     return rp.Speculum(width, shared=True).gates()
 
 
@@ -77,7 +100,7 @@ def gauss_reduction(width: int):
 
 
 def class_group_multiply(width: int, variant="r_plus"):
-    if variant not in ("v1", "r_plus"):
+    if variant not in ("v1", "v1_shared", "r", "r_plus"):
         raise ValueError("invalid composition variant")
     return _materialize(width, variant)
 

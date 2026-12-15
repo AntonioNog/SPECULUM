@@ -17,6 +17,14 @@ SPECULUM genera la composición de Gauss seguida de reducción canónica, admite
 | Probar la traslación en el sitio | `python3 acumulador.py` | [Permutaciones por discriminante](resultados/acumulador.txt) |
 | Ejecutar casos intermedios | `python3 bateria.py` | [4 096 pares por ancho](resultados/bateria.txt) |
 | Reproducir los 403 descensos | `python3 testigo.py` | [Producto normalizado](resultados/testigo.txt) |
+| Reproducir el cuadro 7.6b entero | `python3 profundos.py`, `python3 adversarios.py` | [Segundo lote](resultados/profundos.txt) · [Primer lote](resultados/adversarios.txt) |
+| Contrastar las fórmulas de los tres cuadros | `python3 contraste_formulas.py` | Ancho y CCX de v1, R y R+ sin simular |
+| Auditar la red R a 1024 bits | `python3 validar_1024.py` | [Los dos lotes, 124 pares](resultados/validar_1024.txt) |
+| Auditar R+ a 2048 bits | `python3 validar_2048.py` | [Ocho pares adicionales](resultados/validar_2048.txt) |
+| Prototipo de ventanas de Lehmer | `python3 lehmer_comprimido.py` | [10 000 pares](resultados/lehmer_comprimido.txt) |
+| Comprobar las cotas finitas | `python3 verify_bounds.py` | [1 600 matrices de Gram](resultados/bounds.txt) |
+
+Algunos controladores importan módulos de `historico/`. Al ejecutarlos sueltos, añadir esa carpeta a la ruta: `PYTHONPATH=historico python3 control.py`. `verificar.py` ya lo hace.
 
 ## Interoperabilidad con HarmoniQ
 
@@ -32,6 +40,21 @@ import grupos_de_clases as gc
 c = gc.class_group_multiply(width=2, variant="r_plus")
 assert c.qubit_count == gc.resources(2).wires == 770
 print(gc.resources(1024))    # Resources(wires=177406, ccx=989208026)
+```
+
+Las cinco variantes son `reduction`, `v1`, `v1_shared`, `r` y `r_plus`. `v1`
+usa el calendario de bancos separados de 6.1; `v1_shared` es la misma red con
+el banco común del teorema 4, de modo que su coste CCX es el mismo y sólo
+cambian el ancho y la profundidad. `r` es el control intermedio: la aritmética
+de R+ con el Bézout y el reductor de v1. Las tres últimas dan a 1024 bits
+exactamente las tres filas del cuadro 7.6b del artículo.
+
+```python
+for variante in ("v1_shared", "r", "r_plus"):
+    print(variante, gc.resources(1024, variante))
+# v1_shared Resources(wires=335923, ccx=6735404354)
+# r         Resources(wires=304963, ccx=6177769886)
+# r_plus    Resources(wires=177406, ccx=989208026)
 ```
 
 El circuito es un `QuantumCircuit` de HarmoniQ, así que se guarda sin pérdida en su formato nativo HQC:
@@ -120,7 +143,16 @@ Usar una ruta nueva. El sufijo .gz activa compresión. El exportador del orácul
 | acumulador.py | Traslación en el sitio y enumeración de clases |
 | constante.py | Propagación conservadora de constantes para un segundo operando fijo |
 | clifford_t.py | Descomposición unitaria de referencia con siete T o T inversas por CCX |
+| speculum_qualtran.py | v1 por plantillas en flujo, con intérprete C y recursos de Qualtran |
+| aritmetica_compacta.py | Control intermedio R: aritmética de R+ sobre el Bézout y el reductor de v1 |
+| lehmer_comprimido.py | Prototipo de ventanas de Lehmer de la sección 6.4 |
+| adversarios.py, profundos.py | Los dos lotes de 64 pares a 1024 bits y su reloj entero |
+| validar_*.py, rapido_*.py | Auditorías de R y de R+ a anchos chicos, 1024 y 2048 bits |
+| intermedios.py, control.py, contraste.py | Contrastes independientes contra la referencia entera |
+| contraste_formulas.py | Reprograma desde el texto las fórmulas de los cuadros 7.6a, 7.6b y 7.6c |
+| verify_bounds.py, estimacion_fisica.py | Cotas finitas de la proposición 1.2 y cuadro B.8 |
 | exhaustiva.py, bateria.py, testigo.py | Ensayos pequeños, intermedios y de 403 descensos |
+| *.json en la raíz | Registros de auditoría que los controladores leen por nombre |
 | historico/ | Suite anterior del artículo, con su propio controlador |
 | NOTAS.md | Invariantes, resultados y correcciones para el manuscrito |
 

@@ -37,7 +37,7 @@ if __name__ == "__main__":
     for w in range(2, 6):
         pairs = v1.forms(w)
         answers = [rp.expected(row)[2] for row in pairs]
-        for variant in ("r_plus", "v1"):
+        for variant in ("r_plus", "r", "v1", "v1_shared"):
             check(w, variant, pairs, answers)
         triples = [
             (a, b, c)
